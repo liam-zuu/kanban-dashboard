@@ -373,7 +373,7 @@ document.getElementById('connectBtn').addEventListener('click', () => {
 
   buildUI(n);
   setConn(false, 'connecting...');
-  client = mqtt.connect('ws://broker.emqx.io:8083/mqtt', {
+  client = mqtt.connect('wss://broker.emqx.io:8084/mqtt', {
     clientId: 'kanban_dash_' + Math.random().toString(16).slice(2, 8),
     reconnectPeriod: 2000,
   });
